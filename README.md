@@ -1,10 +1,6 @@
 # 📰 Real-Time News Sentiment Analysis for Stock Prediction
 
-**Research Project under Prof. Philip Treleaven**  
-University College London (UCL), London  
-📅 _April 2025 – Present_
 
----
 
 ## 📌 Objective
 
@@ -60,10 +56,3 @@ Design an intelligent stock prediction tool that integrates real-time financial 
 - 🧠 Incorporate GPT-style zero-shot sentiment summaries  
 - 📊 Expand to multi-asset sentiment coverage (commodities, crypto)  
 - 📈 Introduce reinforcement learning for adaptive signal generation
-
----
-
-## 🤝 Acknowledgements
-
-Supervised by **Prof. Philip Treleaven**, UCL  
-Research in **AI for Financial Markets**
